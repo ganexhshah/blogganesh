@@ -181,6 +181,8 @@ export const blogApi = {
     tags: string[];
     status: 'draft' | 'published' | 'archived';
     featuredImage?: File;
+    featuredImageUrl?: string;
+    featuredImagePublicId?: string;
   }): Promise<ApiResponse<Blog>> => {
     const formData = new FormData();
     

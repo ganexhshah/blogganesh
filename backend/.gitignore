@@ -67,3 +67,4 @@ coverage/
 # Build directory
 dist/
 build/
+.vercel
